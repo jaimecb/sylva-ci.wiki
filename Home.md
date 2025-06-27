@@ -3,6 +3,6 @@
 ## Contents
 
 * [Sylva CI Overview](sylva_intro)
-* [Test Execution Guide](sylva_execute)
 * [Test Scenarios](sylva_scenarios)
+* [Test Execution Guide](sylva_execute)
 * [Developer Information](sylva_development)
