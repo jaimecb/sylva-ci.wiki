@@ -13,7 +13,7 @@ When a scenario begins, Hydra captures logs for each step. These logs are essent
 
 To access these logs:
 
-1. Open the Hydra UI on the sylva-ci machine at port 3000.
+1. Open the Hydra UI on the sylva-ci VM at port 3000.
 2. Select the `sylva-ci` project to view its jobs and evaluations.
 3. The main dashboard displays an overview of all jobs, with the latest runs shown under the `Evaluations` section. This section provides a combined summary of the results for both RKE2 and Kubeadm scenarios.
 4. For detailed logs on a specific test, go to the `Jobs` section and select one of the following:
